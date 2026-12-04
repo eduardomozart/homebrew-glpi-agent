@@ -1,15 +1,15 @@
 cask "glpi-agent-nightly" do
-  version "1.22-git012b1ffe"
+  version "1.22-git5f85b93b"
 
   on_arm do
-    sha256 "10b506281f102ac43a9d91afe1904a3500964d64f116331f2ddf8aa81181ec7c"
+    sha256 "583c9e41a2176e1fa3982f80d0fb3091107345e2361f740f36a53685925a3f60"
 
     url "https://nightly.glpi-project.org/glpi-agent/GLPI-Agent-#{version}_arm64.pkg"
 
     pkg "GLPI-Agent-#{version}_arm64.pkg"
   end
   on_intel do
-    sha256 "f59ab0d732e94790e389a6239e6787672ceee8d8edaccfb5f6b1474a7e998446"
+    sha256 "6243e4c49e789704bd631a0abee4efb92548a602d8d49ad5a1eea1281d671065"
 
     url "https://nightly.glpi-project.org/glpi-agent/GLPI-Agent-#{version}_x86_64.pkg"
 
